@@ -1,5 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>form8ion/renovate-config", ":pinAllExceptPeerDependencies"],
+  "extends": ["./default.json", ":pinAllExceptPeerDependencies"],
   "node": {"supportPolicy": ["lts_latest"], "major": {"enabled": true}}
 }

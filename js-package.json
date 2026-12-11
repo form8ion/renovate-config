@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>form8ion/renovate-config", ":pinOnlyDevDependencies"],
+  "extends": ["./default.json", ":pinOnlyDevDependencies"],
   "baseBranchPatterns": ["$default", "/^(alpha|beta)$/"],
   "packageRules": [
     {
