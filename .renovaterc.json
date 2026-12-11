@@ -1,1 +1,1 @@
-{"extends":["github>form8ion/renovate-config"]}
+{"extends":["./default.json"]}

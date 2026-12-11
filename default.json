@@ -5,8 +5,8 @@
     "replacements:all",
     "helpers:pinGitHubActionDigestsToSemver",
     "security:openssf-scorecard",
-    "github>form8ion/renovate-config:js-replacements",
-    "github>form8ion/renovate-config:workflows-replacements"
+    "./js-replacements.json",
+    "./workflows-replacements.json"
   ],
   "mode": "full",
   "automerge": true,
